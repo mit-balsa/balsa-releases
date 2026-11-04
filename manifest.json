@@ -1,31 +1,56 @@
 {
   "schema": 1,
   "latest": {
-    "version": "v1.1.2",
-    "released_at": "2026-10-31T17:30:15+01:00",
-    "image_tag": "sha-57cd0ad",
+    "version": "v1.1.3",
+    "released_at": "2026-11-03T11:12:00+01:00",
+    "image_tag": "sha-a3f98a6",
     "min_version": null,
     "requires_operator": false,
     "operator_notes_de": null,
-    "notes_de": "## Das ist neu in Balsa v1.1.2\n\nEin Update, das Balsa ruhiger und übersichtlicher macht, vor allem auf der\nStartseite und im Gespräch. Es spielt sich von selbst ein, du musst nichts\nvorbereiten. Deine Mitarbeitenden sehen nach dem Update einen kurzen Beitrag\nin Aktuelles, der die Neuerungen erklärt.\n\n### Eine neue Startseite\n\nDie Startseite ist aufgeräumt: eine Begrüßung, in der Mitte ein Feld zum\nLosschreiben und darunter die drei Aufgaben, die man am häufigsten braucht.\nAngeheftete Aufgaben stehen dort zuerst. Neues aus Aktuelles erscheint als\nschmale Zeile, nur wenn es etwas Neues gibt.\n\nLinks zeigt eine Leiste, was auf die Person wartet, woran sie zuletzt\ngearbeitet hat und was sie angeheftet hat. Am Handy öffnet sich diese Leiste\nüber das Menü oben links.\n\n### Balsa schlägt die passende Aufgabe vor\n\nSchreibt jemand auf der Startseite los, schaut Balsa kurz, ob eine Aufgabe\nbesser passt, etwa der Sozialbericht oder ein Elternbrief, und schlägt bis zu\nzwei vor. Ein Klick nimmt den Text mit in diese Aufgabe. Wählt die Person\nnichts, antwortet Balsa wie gewohnt, und der Vorschlag steht unter der ersten\nAntwort noch einmal.\n\n### Sehen, wie Balsa liest\n\nAn jedem Eingabefeld, ob im Gespräch, im Bericht, in Wissen oder beim\nProtokoll, steht jetzt ein kleines Schild. Die Zahl daneben sagt, wie viele\nNamen und andere persönliche Angaben Balsa gerade schützt. Ein Klick auf das\nSchild zeigt den Text so, wie Balsa ihn gelesen hat. Das gilt auch für\ngesendete Nachrichten, angehängte Dateien und Dokumente in einer Mappe.\n\nAlle Eingabefelder sehen jetzt gleich aus und funktionieren gleich. Dateien\nund Mappen nimmt man über das Plus im Feld dazu.\n\n### Gespräche mit mehr Ruhe und mehr Platz\n\n- Was im Gespräch dabei ist, etwa eine Mappe, Dateien oder eine Richtlinie,\n  steht in einer Karte, die man zu einer kleinen Pille einklappen kann.\n- Antworten erscheinen Absatz für Absatz statt auf einen Schlag. Ist eine\n  Antwort länger als der Bildschirm, bleibt die Ansicht an ihrem Anfang\n  stehen, man liest also von oben.\n- Unter der Antwort stehen „Anpassen“ und „Weiter mit dem Text“ als leise\n  Zeile, zum Beispiel für eine kürzere oder freundlichere Fassung.\n- Ein Gespräch heftet man über die Nadel oben an.\n- Am Handy hat die Antwort mehr Platz: Das Feld ist schmal, solange man nichts\n  tippt, und die Leiste unten verschwindet, solange die Tastatur offen ist.\n\n### Arztbericht und Sozialbericht\n\n- **Arztbericht:** Angaben zu Verhalten, Krisen und Krankheitseinsicht landen\n  jetzt im Feld für übergreifende Faktoren und nicht mehr bei der Pflege.\n- **Sozialbericht:** Wird ambulante Hilfe vorgeschlagen, bleibt das Feld für\n  die Begründung einer stationären Leistung leer.\n\n### Was du als Verwaltung wissen solltest\n\n- **Leiste auf der Startseite:** Sie ist nach dem Update bei allen Konten\n  eingeschaltet. Wer sie nicht möchte, schaltet sie selbst aus unter\n  Einstellungen › Ansicht › „Seitenleiste auf der Startseite“.\n- **Bogen „Bericht zu Leistungen der Teilhabe (Wohngruppe)“:** Das war die\n  Hausvorlage einer einzelnen Einrichtung. Er steht nur noch dort zur\n  Verfügung und verschwindet bei allen anderen aus der Auswahl. Schon\n  begonnene Berichte mit diesem Bogen lassen sich weiter bearbeiten.\n\n### Kleinere Verbesserungen\n\n- Lädt jemand mehrere Dateien auf einmal hoch, wartet Balsa kurz und schickt\n  sie nacheinander, statt eine Fehlermeldung zu zeigen. Am Bildschirm steht\n  „Wartet auf andere Dateien …“.\n- Nachrichten mit Anhang gehen schneller hinaus.\n- Das Schild an einem Dokument in der Mappe öffnet die Leseansicht sofort.\n",
+    "notes_de": "## Das ist neu in Balsa v1.1.3\n\nEin kleines Update mit einer wichtigen Korrektur für Wissen, mehr Platz für die\nRegeln einer Mappe und Sicherheitskorrekturen. Es spielt sich von selbst ein,\ndu musst nichts vorbereiten. Deine Mitarbeitenden sehen nach dem Update einen\nkurzen Beitrag in Aktuelles.\n\n### Wissen läuft auf jedem Server stabil\n\nAuf manchen Servern brach Wissen ab, sobald Balsa die gefundenen Stellen nach\nPassung sortierte. Fragen an die Bibliothek scheiterten dann, oft gleich\nmehrmals hintereinander. Balsa erkennt jetzt selbst, was euer Server kann, und\nwählt den passenden Rechenweg.\n\nAußerdem ist Wissen im Gespräch robuster: Eine sehr lange Nachricht brach die\nSuche in der Bibliothek bisher ab. Jetzt sucht Balsa mit dem Anfang der\nNachricht, die Antwort bezieht trotzdem die ganze Nachricht ein.\n\n### Mehr Platz für die Regeln einer Mappe\n\nIm Feld „Worauf Balsa hier immer achten soll“ einer Mappe haben jetzt bis zu\n8.000 Zeichen Platz statt 1.500. So passen auch ausführliche Vorgaben hinein,\netwa wie Ziele formuliert werden sollen oder welche Abkürzungen ihr nutzt.\nBisher wurde ein längerer eingefügter Text ohne Hinweis abgeschnitten. Jetzt\nzeigt ein Zähler, wie viel Platz noch ist, und wird es zu lang, sagt Balsa das\nund speichert erst, wenn der Text passt.\n\n### Klarer im Bericht-Arbeitsplatz\n\n- Steht ein Punkt unter „Das weiß Balsa schon“ falsch, sagt ein kurzer Satz,\n  wie man ihn korrigiert.\n- Am Eingabefeld steht, dass Balsa dort Angaben für den Bericht erwartet und\n  Regeln, wie Balsa schreiben soll, in die Mappe gehören.\n\n### Sicherheitskorrekturen\n\nMit diesem Update schließen wir mehrere Sicherheitslücken in Bausteinen, auf\ndenen Balsa aufbaut, eine davon als kritisch eingestuft. Wir empfehlen, das\nUpdate bald einzuspielen. An der Bedienung ändert sich dadurch nichts.\n\n### Was du als Verwaltung wissen solltest\n\n- Der Diagnose-Bericht, den du uns bei einem Problem schickst, zeigt jetzt\n  auch, ob Wissen läuft und was euer Server kann. So finden wir die Ursache\n  schneller, ohne nachfragen zu müssen. Inhalte aus euren Dokumenten oder\n  Fragen stehen darin weiterhin nicht.\n",
     "bundle": {
       "image": "balsa-deploy-bundle",
-      "digest": "sha256:61b74edff0d6398c3312db02ebe2ee9d6f68c281ffc96d655cdb422c247bbfe0",
-      "tarball_sha256": "792d23e9f7a2747e053878b81224ffea481a9335ca977e9a6d67fdd239585e01"
+      "digest": "sha256:a08f120509cc84ba116889debc331d60bc3f8e2e92a9f3d676289ced4670a958",
+      "tarball_sha256": "f51e2242ce43148e788360f06ad1576b39e6496cccbb81b2a7d6f4a7f2137a4f"
     },
     "images": {
-      "balsa-pseudonymizer": "sha256:dcf2fe418205d62768f3979299cf8bd36f16bffbe8981d5f85ead94c75e7d4a7",
-      "balsa-media": "sha256:260d605406f10d692f7867f98746b5891df97161ce1c070799898d7292763d10",
-      "balsa-document": "sha256:910ee1e9777fd002d687067f13474540b0af37c7dd1197e4360c6b187236ca8e",
-      "balsa-meeting": "sha256:49e61b8aaca60b07b84c8c94bc0b72717f8d526c1049c071eb1550a8992f3ad6",
-      "balsa-tts": "sha256:42a2fa84e5af90d29206dc8475ef018ee97d7c3a986928297b69ef9b54f5b1d3",
-      "balsa-backend": "sha256:68052b099de10bd85cf05477caac90313394e53d8a717e95e7a377730b82f36f",
-      "balsa-frontend": "sha256:b5ef29802c6c4c3227ffafc69b666ed9f43f514b0b1e0ec13140400a7b364111",
-      "balsa-wissen": "sha256:0a23b7a649219a069b547bc355cddf9101cf44a51b04e9f9abb6008de8026ec2"
+      "balsa-pseudonymizer": "sha256:5007786c3352fedb24e3fb3d2391f9a80895323ba257564d854bc774652fc7ab",
+      "balsa-media": "sha256:dc09c3050b32fae16e2b9e7fae8df3d1c68fcb259ca667c8eb6dfa57a7171568",
+      "balsa-document": "sha256:70247a47e8ba53d3dd064a37866cb661a94435648224d518bff80e5bcc63db1b",
+      "balsa-meeting": "sha256:e99650afe01f99be3c8417c1c8127f66df39a4211986cb0c77cc7fc3097e10ab",
+      "balsa-tts": "sha256:733826db319be679a0b8fce0d7c9df3ac8a6e8ce70fa2b82fed31a05c7487096",
+      "balsa-backend": "sha256:0e09a70d08665a86bd5bec55d7ad4d381b7e224bd19580c201460ba4e9305d6a",
+      "balsa-frontend": "sha256:1f1123bb5321b08fc93075d466e3ca4c24a3d7ad12e1fe773db6641b95a4efed",
+      "balsa-wissen": "sha256:8f15bea821a1435d2ef2c518975cb4e957ac50720ba6a90c3ca11ff02560e7ec"
     },
     "optional_images": {}
   },
   "history": [
+    {
+      "version": "v1.1.2",
+      "released_at": "2026-10-31T17:30:15+01:00",
+      "image_tag": "sha-57cd0ad",
+      "min_version": null,
+      "requires_operator": false,
+      "operator_notes_de": null,
+      "notes_de": "## Das ist neu in Balsa v1.1.2\n\nEin Update, das Balsa ruhiger und übersichtlicher macht, vor allem auf der\nStartseite und im Gespräch. Es spielt sich von selbst ein, du musst nichts\nvorbereiten. Deine Mitarbeitenden sehen nach dem Update einen kurzen Beitrag\nin Aktuelles, der die Neuerungen erklärt.\n\n### Eine neue Startseite\n\nDie Startseite ist aufgeräumt: eine Begrüßung, in der Mitte ein Feld zum\nLosschreiben und darunter die drei Aufgaben, die man am häufigsten braucht.\nAngeheftete Aufgaben stehen dort zuerst. Neues aus Aktuelles erscheint als\nschmale Zeile, nur wenn es etwas Neues gibt.\n\nLinks zeigt eine Leiste, was auf die Person wartet, woran sie zuletzt\ngearbeitet hat und was sie angeheftet hat. Am Handy öffnet sich diese Leiste\nüber das Menü oben links.\n\n### Balsa schlägt die passende Aufgabe vor\n\nSchreibt jemand auf der Startseite los, schaut Balsa kurz, ob eine Aufgabe\nbesser passt, etwa der Sozialbericht oder ein Elternbrief, und schlägt bis zu\nzwei vor. Ein Klick nimmt den Text mit in diese Aufgabe. Wählt die Person\nnichts, antwortet Balsa wie gewohnt, und der Vorschlag steht unter der ersten\nAntwort noch einmal.\n\n### Sehen, wie Balsa liest\n\nAn jedem Eingabefeld, ob im Gespräch, im Bericht, in Wissen oder beim\nProtokoll, steht jetzt ein kleines Schild. Die Zahl daneben sagt, wie viele\nNamen und andere persönliche Angaben Balsa gerade schützt. Ein Klick auf das\nSchild zeigt den Text so, wie Balsa ihn gelesen hat. Das gilt auch für\ngesendete Nachrichten, angehängte Dateien und Dokumente in einer Mappe.\n\nAlle Eingabefelder sehen jetzt gleich aus und funktionieren gleich. Dateien\nund Mappen nimmt man über das Plus im Feld dazu.\n\n### Gespräche mit mehr Ruhe und mehr Platz\n\n- Was im Gespräch dabei ist, etwa eine Mappe, Dateien oder eine Richtlinie,\n  steht in einer Karte, die man zu einer kleinen Pille einklappen kann.\n- Antworten erscheinen Absatz für Absatz statt auf einen Schlag. Ist eine\n  Antwort länger als der Bildschirm, bleibt die Ansicht an ihrem Anfang\n  stehen, man liest also von oben.\n- Unter der Antwort stehen „Anpassen“ und „Weiter mit dem Text“ als leise\n  Zeile, zum Beispiel für eine kürzere oder freundlichere Fassung.\n- Ein Gespräch heftet man über die Nadel oben an.\n- Am Handy hat die Antwort mehr Platz: Das Feld ist schmal, solange man nichts\n  tippt, und die Leiste unten verschwindet, solange die Tastatur offen ist.\n\n### Arztbericht und Sozialbericht\n\n- **Arztbericht:** Angaben zu Verhalten, Krisen und Krankheitseinsicht landen\n  jetzt im Feld für übergreifende Faktoren und nicht mehr bei der Pflege.\n- **Sozialbericht:** Wird ambulante Hilfe vorgeschlagen, bleibt das Feld für\n  die Begründung einer stationären Leistung leer.\n\n### Was du als Verwaltung wissen solltest\n\n- **Leiste auf der Startseite:** Sie ist nach dem Update bei allen Konten\n  eingeschaltet. Wer sie nicht möchte, schaltet sie selbst aus unter\n  Einstellungen › Ansicht › „Seitenleiste auf der Startseite“.\n- **Bogen „Bericht zu Leistungen der Teilhabe (Wohngruppe)“:** Das war die\n  Hausvorlage einer einzelnen Einrichtung. Er steht nur noch dort zur\n  Verfügung und verschwindet bei allen anderen aus der Auswahl. Schon\n  begonnene Berichte mit diesem Bogen lassen sich weiter bearbeiten.\n\n### Kleinere Verbesserungen\n\n- Lädt jemand mehrere Dateien auf einmal hoch, wartet Balsa kurz und schickt\n  sie nacheinander, statt eine Fehlermeldung zu zeigen. Am Bildschirm steht\n  „Wartet auf andere Dateien …“.\n- Nachrichten mit Anhang gehen schneller hinaus.\n- Das Schild an einem Dokument in der Mappe öffnet die Leseansicht sofort.\n",
+      "bundle": {
+        "image": "balsa-deploy-bundle",
+        "digest": "sha256:61b74edff0d6398c3312db02ebe2ee9d6f68c281ffc96d655cdb422c247bbfe0",
+        "tarball_sha256": "792d23e9f7a2747e053878b81224ffea481a9335ca977e9a6d67fdd239585e01"
+      },
+      "images": {
+        "balsa-pseudonymizer": "sha256:dcf2fe418205d62768f3979299cf8bd36f16bffbe8981d5f85ead94c75e7d4a7",
+        "balsa-media": "sha256:260d605406f10d692f7867f98746b5891df97161ce1c070799898d7292763d10",
+        "balsa-document": "sha256:910ee1e9777fd002d687067f13474540b0af37c7dd1197e4360c6b187236ca8e",
+        "balsa-meeting": "sha256:49e61b8aaca60b07b84c8c94bc0b72717f8d526c1049c071eb1550a8992f3ad6",
+        "balsa-tts": "sha256:42a2fa84e5af90d29206dc8475ef018ee97d7c3a986928297b69ef9b54f5b1d3",
+        "balsa-backend": "sha256:68052b099de10bd85cf05477caac90313394e53d8a717e95e7a377730b82f36f",
+        "balsa-frontend": "sha256:b5ef29802c6c4c3227ffafc69b666ed9f43f514b0b1e0ec13140400a7b364111",
+        "balsa-wissen": "sha256:0a23b7a649219a069b547bc355cddf9101cf44a51b04e9f9abb6008de8026ec2"
+      },
+      "optional_images": {}
+    },
     {
       "version": "v1.1.1",
       "released_at": "2026-10-27T08:24:26+01:00",
